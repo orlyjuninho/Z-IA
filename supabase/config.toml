@@ -1,1 +1,3 @@
-project_id = "dmlervymezifrhrpdwyk"
+# Substitua pelo ref do projeto criado na organização Supabase "Z-IA"
+# (Dashboard → Z-IA → New project → Settings → General → Reference ID)
+project_id = "SUBSTITUA_PELO_PROJECT_REF"

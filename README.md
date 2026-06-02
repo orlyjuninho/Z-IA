@@ -17,16 +17,22 @@ cp .env.example .env
 npm run dev
 ```
 
-## Supabase
+## Supabase (organização **Z-IA**)
 
-1. Crie um projeto em [supabase.com](https://supabase.com) ou use o existente (`supabase/config.toml` → `project_id`).
-2. Aplique as migrations:
+Use a organização **Z-IA** no [dashboard Supabase](https://supabase.com/dashboard) (separada de Zaia Law / Z Core).
+
+1. Com a org **Z-IA** selecionada → **New project** (ex.: nome `Z-IA`, região `South America (São Paulo)` ou `East US`).
+2. Aguarde o projeto ficar **Active** → **Settings → General** → copie o **Reference ID**.
+3. Atualize `supabase/config.toml` (`project_id`) e o `.env` local (veja `.env.example`).
+4. Aplique as migrations:
 
 ```bash
 supabase login
 supabase link --project-ref SEU_PROJECT_REF
 supabase db push
 ```
+
+> **Nota:** O projeto antigo do Lovable (`dmlervymezifrhrpdwyk`) não faz parte da org Z-IA. Use apenas o novo projeto criado em Z-IA.
 
 3. No painel Supabase → **Authentication** → URL Configuration, adicione:
    - Site URL: `https://seu-app.vercel.app`
@@ -41,16 +47,10 @@ Chaves Anthropic e URL do Ollama ficam **por usuário** na tabela `user_settings
 
 ## GitHub
 
-```bash
-git init
-git add .
-git commit -m "Initial commit: Z-IA chat Claude + Ollama"
-```
-
-Crie o repositório em GitHub (site ou [GitHub CLI](https://cli.github.com/)) e envie:
+Repositório: [github.com/orlyjuninho/Z-IA](https://github.com/orlyjuninho/Z-IA)
 
 ```bash
-git remote add origin https://github.com/SEU_USUARIO/Z-IA.git
+git remote add origin https://github.com/orlyjuninho/Z-IA.git
 git branch -M main
 git push -u origin main
 ```
